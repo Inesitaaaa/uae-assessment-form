@@ -1,0 +1,223 @@
+优化代码，生成预览
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>iinSolution - 阿联酋中东市场准入专家</title>
+    <link href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #051C33; /* 核心深蓝 */
+            --accent: #f1b11c;  /* iinSolution Gold */
+            --bg: #F8F9FA;
+            --card: #FFFFFF;
+            --text-dark: #2D3436;
+            --text-gray: #636E72;
+            --border: #DFE6E9;
+        }
+
+        body {
+            font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+            background-color: var(--bg);
+            color: var(--text-dark);
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+        }
+
+        .top-bar { height: 6px; background: linear-gradient(90deg, var(--primary), var(--accent)); }
+
+        .header {
+            background-color: var(--primary);
+            color: white;
+            padding: 60px 20px 80px 20px;
+            text-align: center;
+        }
+
+        .brand-logo {
+            font-family: 'Dela Gothic One', cursive;
+            font-style: italic;
+            font-size: 52px;
+            color: var(--accent);
+            margin-bottom: 15px;
+            display: block;
+            letter-spacing: -1px;
+        }
+
+        .header h1 { margin: 0; font-size: 26px; font-weight: 600; letter-spacing: 2px; }
+        .header p { margin: 15px 0 0; opacity: 0.8; font-size: 15px; font-weight: 300; text-transform: uppercase; }
+
+        .main-container {
+            max-width: 960px;
+            margin: -60px auto 80px;
+            padding: 0 20px;
+        }
+
+        .form-section {
+            background: var(--card);
+            border-radius: 12px;
+            padding: 45px;
+            margin-bottom: 30px;
+            box-shadow: 0 15px 35px rgba(5, 28, 51, 0.1);
+            border: 1px solid var(--border);
+        }
+
+        .section-header {
+            display: flex;
+            align-items: center;
+            margin-bottom: 25px;
+            padding-bottom: 15px;
+            border-bottom: 2px solid #F0F2F5;
+        }
+
+        .section-number {
+            background: var(--accent);
+            color: var(--primary);
+            width: 36px;
+            height: 36px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 8px;
+            margin-right: 15px;
+            font-weight: 900;
+            font-size: 20px;
+        }
+
+        .section-title { font-size: 22px; font-weight: 600; color: var(--primary); }
+
+        /* 核心优势网格 */
+        .intro-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 30px;
+            margin-top: 25px;
+        }
+
+        .intro-item {
+            border-left: 3px solid var(--accent);
+            padding-left: 15px;
+        }
+
+        .intro-item h3 { color: var(--primary); margin: 0 0 10px 0; font-size: 18px; }
+        .intro-item p { font-size: 14px; color: var(--text-gray); margin: 0; }
+
+        /* 成功案例板块样式 */
+        .case-card {
+            background: #FDFBFA;
+            border: 1px solid var(--accent);
+            border-radius: 8px;
+            padding: 25px;
+            margin-top: 30px;
+            display: flex;
+            align-items: flex-start;
+            gap: 20px;
+        }
+
+        .case-tag {
+            background: var(--primary);
+            color: var(--accent);
+            padding: 4px 12px;
+            border-radius: 4px;
+            font-size: 12px;
+            font-weight: bold;
+            display: inline-block;
+            margin-bottom: 10px;
+        }
+
+        /* 飞书内嵌容器 */
+        .iframe-container {
+            width: 100%;
+            height: 1000px;
+            border: none;
+            overflow: hidden;
+            border-radius: 0 0 12px 12px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 40px;
+            font-size: 12px;
+            color: var(--text-gray);
+            border-top: 1px solid var(--border);
+        }
+
+        @media (max-width: 768px) {
+            .intro-grid { grid-template-columns: 1fr; }
+            .brand-logo { font-size: 38px; }
+            .case-card { flex-direction: column; }
+        }
+    </style>
+</head>
+<body>
+
+<div class="top-bar"></div>
+<header class="header">
+    <span class="brand-logo">iinSolution</span>
+    <h1>阿联酋市场准入与资源对接平台</h1>
+    <p>Empowering Global Enterprises in the Middle East</p>
+</header>
+
+<div class="main-container">
+    
+    <div class="form-section">
+        <div class="section-header">
+            <div class="section-number">💡</div>
+            <div class="section-title">关于 iinSolution</div>
+        </div>
+        <p style="font-size: 16px; color: var(--text-dark); font-weight: 500;">
+            iinSolution 致力于连接中国顶尖科技力量与阿联酋产业资源。
+        </p>
+        
+        <div class="intro-grid">
+            <div class="intro-item">
+                <h3>战略资源对接</h3>
+                <p>作为沙迦科技园 (SRTIP) 深度合作伙伴，为企业争取专属税收政策、科研补贴及政府项目准入绿道。</p>
+            </div>
+            <div class="intro-item">
+                <h3>工业土地匹配</h3>
+                <p>深度整合 Hussain 工业区等稀缺地块，精准解决中国制造企业在阿落地的基建与能源供应难题。</p>
+            </div>
+        </div>
+
+        <div class="case-card">
+            <div style="flex: 1;">
+                <span class="case-tag">SUCCESS CASE 成功案例</span>
+                <h3 style="color: var(--primary); margin: 5px 0 15px 0;">深圳 LaiPic 来画科技</h3>
+                <p style="font-size: 14px; color: var(--text-gray); line-height: 1.8;">
+                    作为中国数字创意出海的领军企业，<b>来画科技</b>在 iinSolution 的深度协助下，成功入驻沙迦科技园 (SRTIP) 并设立其中东总部。
+                    <br><br>
+                    我们协助其完成了从商业执照申请、知识产权保护、到对接当地传媒与政府数字化订单的全流程。来画的 AI 数字人技术目前已在中东多项政府数字化转型项目中得到应用，成为中国高精尖技术“扎根”中东的典范。
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <div class="form-section" style="padding-bottom: 0; margin-bottom: 0; border-radius: 12px 12px 0 0; border-bottom: none;">
+        <div class="section-header">
+            <div class="section-number">🚀</div>
+            <div class="section-title">中东落地需求初评表</div>
+        </div>
+        <p style="font-size: 14px; color: var(--text-gray); margin-bottom: 0;">
+            请在下方窗口中完成结构化诉求填写并上传公司简介。您的数据将通过飞书安全加密传输，我们将在 48 小时内为您反馈初步匹配建议。
+        </p>
+    </div>
+
+    <div class="form-section" style="padding: 0; border-radius: 0 0 12px 12px; overflow: hidden;">
+        <iframe 
+            class="iframe-container"
+            src="https://faisxhub.feishu.cn/share/base/form/shrcnxxxxxx" 
+            frameborder="0">
+        </iframe>
+    </div>
+
+</div>
+
+<footer>
+    © 2026 iinSolution Middle East Strategic Access. <br>
+    Partnered with SRTIP & Sharjah Industrial Zones.
+</footer>
+
+</body>
+</html>
